@@ -60,11 +60,11 @@ export default function ConnexionForm({ linkExpired }: { linkExpired: boolean })
       <div className="mx-auto max-w-md rounded-[2rem] bg-white p-7 shadow-[0_20px_60px_rgba(15,23,42,0.08)] sm:p-10">
         <div className="flex items-center gap-3">
           <span className="grid h-11 w-11 place-items-center rounded-xl border border-slate-200 bg-white p-1.5 shadow-sm">
-            <Image src="/logo/logo.png" alt="Sphorix" width={36} height={36} priority />
+            <Image src="/logo/logo.png" alt="" width={36} height={36} priority />
           </span>
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-orange-600">Compte Sphorix</p>
+          <Image src="/logo/sphorix-wordmark.svg" alt="Sphorix France" width={170} height={32} priority />
         </div>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Se connecter</h1>
+        <h1 className="mt-5 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Se connecter</h1>
         <p className="mt-3 text-sm leading-relaxed text-slate-600">Connectez-vous pour retrouver votre espace ou administrer les produits selon vos droits.</p>
 
         <div className="mt-6 flex rounded-2xl bg-slate-100 p-1 text-sm font-semibold">

@@ -138,7 +138,7 @@ export default function InvitationForm({ token }: { token: string }) {
             </form>
 
             <div className="mt-7 border-t border-slate-100 pt-6">
-              <p className="text-sm font-semibold text-slate-800">Vous avez déjà un compte Sphorix ?</p>
+              <p className="text-sm font-semibold text-slate-800">Vous avez déjà un compte Sphorix France ?</p>
               <label htmlFor="email" className="mt-3 block text-sm font-medium text-slate-700">Adresse email du compte</label>
               <input id="email" type="email" autoComplete="email" value={email} onChange={(event) => setEmail(event.target.value)} className="mt-1.5 w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-orange-400" />
               <button type="button" onClick={() => void sendSignInLink()} disabled={isLoading || !email.trim()} className="mt-3 w-full rounded-full border border-slate-300 px-5 py-3 text-sm font-bold text-slate-700 hover:border-orange-400 disabled:opacity-50">

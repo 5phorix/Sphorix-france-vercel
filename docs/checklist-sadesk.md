@@ -186,13 +186,22 @@ Les captures Sage partagées par l’utilisateur servent de référence d’ergo
 ## 6. Stocks et Équipements
 
 ### Stocks et expéditions
-- [ ] Articles, entrepôts, emplacements, lots, numéros de série et seuils.
-- [ ] Réceptions, expéditions, transferts, inventaires et ajustements justifiés.
-- [ ] Quantités disponibles, réservées et en commande.
+- [x] Première maquette du tableau de bord Stocks inspirée de la référence fournie : navigation dédiée, recherche, période, indicateurs, graphiques et fiche tabulaire.
+- [x] Tableau des produits avec catégorie, stock, seuil, valeur unitaire et totale, statut, recherche, filtre, export CSV et impression.
+- [x] Création locale de fiches article de base et affichage d’un seuil préconfiguré dans un entrepôt.
+- [x] Réception manuelle locale, avec saisie d’un lot et d’une date d’expiration pour les articles suivis par lot.
+- [x] Import CSV/XLSX de fiches de stock avec aperçu avant application et journalisation locale des écarts.
+- [x] Lecture locale de factures XML/PDF/images et prise de photo sur appareil compatible ; rapprochement manuel des articles, saisie des quantités et des lots avant réception.
+- [ ] Vérifier le rendu final en clair, sombre et mobile ; l’interface et ses interactions sont encore en première itération.
+- [ ] Articles, lots et quantités disponibles, réservées et attendues reliés aux données partagées des modules Achats et Ventes.
+- [ ] Expéditions, transferts, inventaires avec comptage à l’aveugle, approbation des écarts et ajustements justifiés.
 - [ ] Valorisation paramétrable, écritures de stock et état valorisé à une date donnée.
-- [ ] Lecture de codes-barres et saisie rapide.
+- [x] Saisie d’un code-barres par lecteur clavier et lancement d’une réception manuelle après scan.
+- [ ] Lecture optique des codes-barres par caméra.
 - [ ] Bons de livraison, transporteurs, retours et lien avec Ventes.
 - [ ] Indicateurs de rotation, ruptures, stock dormant et réapprovisionnement.
+- [ ] Backend, droits d’approbation, données partagées et synchronisation multi-utilisateur ; l’interface actuelle conserve les données dans le navigateur.
+- [ ] Remplacer les données de démonstration et la tendance illustrative du graphique par les prix et historiques réels.
 
 ### Équipements et immobilisations
 - [ ] Registre des immobilisations, date, coût, durée, localisation et responsable.

@@ -27,7 +27,7 @@ export const MODULES_SADESK: ModuleSadesk[] = [
   { id: "clients", name: "Créances", group: "Clients", description: "Suivi dédié des impayés, anciennetés, relances et litiges.", status: "planned", linkedTo: ["ventes", "compta", "tresorerie"] },
   { id: "achats", name: "Achats", group: "Opérations", description: "Fournisseurs, commandes, factures d'achat et dettes restent à intégrer.", status: "planned", linkedTo: ["compta", "gestion", "logistique", "qualite"] },
   { id: "depenses", name: "Suivi des dépenses", group: "Opérations", description: "Saisie et suivi local des dépenses et de leurs budgets, sans intégration comptable complète.", href: "/produits/depenses", status: "partial", linkedTo: ["compta", "gestion", "achats"] },
-  { id: "logistique", name: "Stocks & équipements", group: "Opérations", description: "Articles, mouvements de stock, immobilisations et amortissements.", status: "planned", linkedTo: ["achats", "ventes", "compta", "maintenance"] },
+  { id: "logistique", name: "Stocks & équipements", group: "Opérations", description: "Articles, mouvements de stock, immobilisations et amortissements.", href: "/produits/stocks", status: "partial", linkedTo: ["achats", "ventes", "compta", "maintenance"] },
   { id: "rh", name: "Équipe & Salaires", group: "Équipes", description: "Collaborateurs, données de paie importées et analyse des coûts de personnel.", status: "planned", linkedTo: ["compta", "gestion"] },
   { id: "qualite", name: "Contrôle de qualité", group: "Transverse", description: "Anomalies, contrôles inter-modules, corrections validées et traçabilité.", status: "planned", linkedTo: ["compta", "ventes", "achats", "logistique"] },
 ];

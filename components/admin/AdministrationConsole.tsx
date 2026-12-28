@@ -12,6 +12,7 @@ import {
   Bot,
   Building2,
   Check,
+  Archive,
   CircleDollarSign,
   Clock3,
   CreditCard,
@@ -402,6 +403,9 @@ export default function AdministrationConsole({ userEmail, role }: { userEmail: 
               <Link href="/administration/chatbot" className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-slate-300 transition hover:bg-white/10 hover:text-white">
                 <Bot className="h-4 w-4 text-slate-400" />Assistant conversationnel
               </Link>
+              <Link href="/administration/factures" className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-slate-300 transition hover:bg-white/10 hover:text-white">
+                <Archive className="h-4 w-4 text-slate-400" />Archives factures
+              </Link>
               <Link href="/administration/suivi-clients" className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-slate-300 transition hover:bg-white/10 hover:text-white">
                 <Users className="h-4 w-4 text-slate-400" />Suivi des clients
               </Link>
@@ -443,6 +447,7 @@ export default function AdministrationConsole({ userEmail, role }: { userEmail: 
             <nav className="flex gap-1 overflow-x-auto">
               {navigation.map(({ id, label, icon: Icon }) => <button key={id} type="button" onClick={() => setActiveTab(id)} className={`flex shrink-0 items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold ${activeTab === id ? "bg-[#14213d] text-white" : "text-slate-600 hover:bg-slate-100"}`}><Icon className="h-3.5 w-3.5" />{label}</button>)}
               <Link href="/administration/chatbot" className="flex shrink-0 items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-100"><Bot className="h-3.5 w-3.5" />Assistant</Link>
+              <Link href="/administration/factures" className="flex shrink-0 items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-100"><Archive className="h-3.5 w-3.5" />Factures</Link>
               <Link href="/administration/suivi-clients" className="flex shrink-0 items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-100"><Users className="h-3.5 w-3.5" />Suivi clients</Link>
             </nav>
           </div>

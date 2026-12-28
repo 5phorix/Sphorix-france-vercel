@@ -24,6 +24,8 @@ export default function MentionsLegalesPage() {
               </div>
             </div>
             <dl className="mt-4 grid gap-2 sm:grid-cols-[auto_1fr] sm:gap-x-4">
+              <dt className="font-semibold text-slate-900">Adresse</dt>
+              <dd>6 rue Gérard Philippe, 18100 Vierzon</dd>
               <dt className="font-semibold text-slate-900">SIREN</dt>
               <dd>939 223 335</dd>
               <dt className="font-semibold text-slate-900">SIRET</dt>

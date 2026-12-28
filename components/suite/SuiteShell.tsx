@@ -24,6 +24,10 @@ export default function SuiteShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const nav = useMemo(() => buildNav(), []);
 
+  if (pathname === "/produits/stocks") {
+    return <div className="sd min-h-screen">{children}</div>;
+  }
+
   return (
     <div className="sd">
       <div className="mx-auto flex min-h-screen max-w-[96rem] flex-col lg:flex-row">
