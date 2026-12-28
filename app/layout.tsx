@@ -16,9 +16,9 @@ const geistSans = Geist({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sphorix.fr"),
-  title: "Sphorix France | applications numériques sur mesure pour PME",
+  title: "Sphorix France | Gestion en ordre et outils sur mesure",
   description:
-    "Conception d’applications numériques sur mesure pour les PME : connexion des outils, automatisation des processus et données utiles à la décision.",
+    "Pièces rangées, suivi de vos chiffres, facture électronique et outils sur mesure pour artisans, commerçants et indépendants.",
   keywords: [
     "application numérique sur mesure",
     "application métier pour PME",
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: "https://www.sphorix.fr",
     siteName: "Sphorix France",
-    title: "Sphorix France | applications numériques sur mesure pour PME",
-    description: "Applications sur mesure pour connecter vos outils, automatiser vos processus et prendre de meilleures décisions.",
+    title: "Sphorix France | Gestion en ordre et outils sur mesure",
+    description: "Pièces rangées, suivi de vos chiffres, facture électronique et outils sur mesure pour artisans, commerçants et indépendants.",
     images: [
       {
         url: "/og-image.png",
@@ -69,8 +69,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sphorix France | applications numériques sur mesure pour PME",
-    description: "Applications sur mesure pour connecter vos outils, automatiser vos processus et prendre de meilleures décisions.",
+    title: "Sphorix France | Gestion en ordre et outils sur mesure",
+    description: "Pièces rangées, suivi de vos chiffres, facture électronique et outils sur mesure pour artisans, commerçants et indépendants.",
     images: ["/og-image.png"],
   },
   verification: {
@@ -126,7 +126,7 @@ export default function RootLayout({
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Suivi comptable et budgétaire",
+            name: "Suivi mensuel de gestion",
           },
         },
       ],
@@ -146,7 +146,7 @@ export default function RootLayout({
           strategy="beforeInteractive"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaOrgJson) }}
         />
-        <meta name="theme-color" content="#2563eb" />
+        <meta name="theme-color" content="#1F2F96" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         <link rel="icon" href="/logo/logo.png" />
