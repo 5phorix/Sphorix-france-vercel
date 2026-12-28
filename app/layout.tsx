@@ -19,27 +19,6 @@ export const metadata: Metadata = {
   title: "Sphorix France | Gestion en ordre et outils sur mesure",
   description:
     "Pièces rangées, suivi de vos chiffres, facture électronique et outils sur mesure pour artisans, commerçants et indépendants.",
-  keywords: [
-    "application numérique sur mesure",
-    "application métier pour PME",
-    "automatisation des processus",
-    "connexion des outils",
-    "tableau de bord pour PME",
-    "suivi budgétaire",
-    "suivi de trésorerie",
-    "gestion analytique",
-    "application métier",
-    "développement d'application sur mesure",
-    "tableaux de bord",
-    "suivi d'activité",
-    "organisation des données",
-    "KPI",
-    "rentabilité",
-    "Paris",
-    "Orléans",
-    "Vierzon",
-    "France",
-  ],
   authors: [{ name: "Sphorix France" }],
   creator: "Sphorix France",
   publisher: "Sphorix France",
@@ -72,9 +51,6 @@ export const metadata: Metadata = {
     title: "Sphorix France | Gestion en ordre et outils sur mesure",
     description: "Pièces rangées, suivi de vos chiffres, facture électronique et outils sur mesure pour artisans, commerçants et indépendants.",
     images: ["/og-image.png"],
-  },
-  verification: {
-    google: "",
   },
 };
 

@@ -1,21 +1,17 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
-import { articles } from "@/content/blog/articles";
+import Link from "next/link";
+import { publishedArticles } from "@/lib/admin/blog";
 import Footer from "@/sections/Footer";
 import Navbar from "@/sections/Navbar";
 
-export const metadata: Metadata = {
-  title: "Blog | Sphorix France",
-  description: "Des conseils courts pour garder la main sur vos chiffres.",
-  alternates: { canonical: "/blog" },
-};
+export const metadata = pageMetadata("Blog | Sphorix France", "Des conseils courts pour garder la main sur vos chiffres.", "/blog");
 
 // Recalcule la page chaque heure pour faire paraître les articles approuvés à leur date.
 export const revalidate = 3600;
 
-export default function BlogPage() {
-  const today = new Date().toISOString().slice(0, 10);
-  const published = articles.filter((article) => article.approved && article.publishOn <= today);
+export default async function BlogPage() {
+  const published = await publishedArticles();
 
   return (
     <>
@@ -29,14 +25,11 @@ export default function BlogPage() {
           ) : (
             <div className="mt-10 grid gap-5 md:grid-cols-3">
               {published.map((article) => (
-                <article key={article.slug} id={article.slug} className="rounded-2xl border-t-4 border-[#1F2F96] bg-white p-6">
+                <article key={article.slug} className="rounded-2xl border-t-4 border-[#1F2F96] bg-white p-6">
                   <p className="text-sm font-semibold text-[#1F2F96]">{article.topic}</p>
                   <h2 className="mt-2 text-xl font-semibold">{article.title}</h2>
                   <p className="mt-2 text-[#454B5C]">{article.summary}</p>
-                  <details className="mt-3">
-                    <summary className="cursor-pointer font-semibold text-[#1F2F96]">Lire l’article</summary>
-                    {article.body.map((paragraph) => <p key={paragraph} className="mt-3">{paragraph}</p>)}
-                  </details>
+                  <Link href={`/blog/${article.slug}`} className="mt-3 inline-block font-semibold text-[#1F2F96] underline">Lire : {article.title}</Link>
                 </article>
               ))}
             </div>

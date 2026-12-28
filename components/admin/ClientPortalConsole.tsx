@@ -402,7 +402,7 @@ export default function ClientPortalConsole() {
                       ))}
                       {!subscriptions.length && <p className="text-sm text-slate-500">Aucun logiciel ou abonnement associé.</p>}
                     </div>
-                    <Link href="/administration" className="mt-4 inline-block text-sm font-semibold text-emerald-700 hover:underline">Gérer les logiciels et abonnements →</Link>
+                    <Link href="/administration/clients" className="mt-4 inline-block text-sm font-semibold text-emerald-700 hover:underline">Gérer les fiches clients →</Link>
                   </section>
 
                   <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">

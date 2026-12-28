@@ -18,9 +18,23 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+const business = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "Sphorix France",
+  url: "https://www.sphorix.fr",
+  logo: "https://www.sphorix.fr/logo/logo.png",
+  image: "https://www.sphorix.fr/og-image.png",
+  email: "contact@sphorix.fr",
+  telephone: "+33781525393",
+  areaServed: "FR",
+  address: { "@type": "PostalAddress", streetAddress: "6 rue Gérard Philippe", postalCode: "18100", addressLocality: "Vierzon", addressCountry: "FR" },
+};
+
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(business) }} />
       <Navbar />
       <main className="bg-[#FAF8F4] pt-20 text-[#1F2433]">
         <section className="bg-[#FFF9EC] px-4 py-16 sm:px-6 lg:py-24">

@@ -23,7 +23,19 @@ export type Database = {
           }
         },"public": {
           Tables: {
-            "client_invitations": {
+            "company_invoices": {
+                  Row: {
+                    "amount_ttc": number,"created_at": string,"direction": string,"file_size": number,"id": string,"invoice_date": string,"invoice_number": string,"mime_type": string,"original_name": string,"party_name": string,"sha256": string,"storage_path": string,"uploaded_by": string | null
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "amount_ttc": number,"created_at"?: string,"direction": string,"file_size": number,"id"?: string,"invoice_date": string,"invoice_number": string,"mime_type": string,"original_name": string,"party_name": string,"sha256": string,"storage_path": string,"uploaded_by"?: string | null
+                  }
+                  Update: {
+                    [_ in never]: never
+                  }
+                  Relationships: []
+                },"client_invitations": {
                   Row: {
                     "accepted_at": string | null,"created_at": string,"created_by": string | null,"expires_at": string,"id": string,"subscriber_id": string,"token_hash": string
                   }

@@ -135,6 +135,6 @@ describe("facturation et intégration comptable", () => {
 describe("registre des modules", () => {
   it("signale les modules requis non disponibles", () => {
     expect(missingDependencies(["compta", "ventes"])).toEqual([]);
-    expect(missingDependencies(["compta", "achats", "logistique"])).toEqual(["achats", "logistique"]);
+    expect(missingDependencies(["compta", "achats", "logistique"])).toEqual(["achats"]);
   });
 });

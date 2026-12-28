@@ -11,7 +11,6 @@ const pageLinks = [
 const legalLinks = [
   { label: "Mentions légales", href: "/mentions-legales" },
   { label: "Confidentialité", href: "/politique-confidentialite" },
-  { label: "Conditions générales", href: "/cgv" },
 ];
 
 export default function Footer() {

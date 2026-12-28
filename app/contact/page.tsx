@@ -1,16 +1,10 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
 import Navbar from "@/sections/Navbar";
 import Contact from "@/sections/Contact";
 import Footer from "@/sections/Footer";
 
-export const metadata: Metadata = {
-  title: "Contact | Sphorix France",
-  description: "Parlons de votre activité : décrivez votre besoin, nous revenons vers vous.",
-  alternates: {
-    canonical: "/contact",
-  },
-};
+export const metadata = pageMetadata("Contact | Sphorix France", "Parlons de votre activité : décrivez votre besoin, nous revenons vers vous.", "/contact");
 
 export default function ContactPage() {
   return (

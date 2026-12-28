@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 import PlatformStrip from "@/components/site/PlatformStrip";
@@ -10,12 +10,7 @@ import Navbar from "@/sections/Navbar";
 
 const description = "Pièces rangées, argent suivi, stock juste, outil sur mesure, facture électronique et suivi mensuel de votre gestion.";
 
-export const metadata: Metadata = {
-  title: "Services | Sphorix France",
-  description,
-  alternates: { canonical: "/services" },
-  openGraph: { title: "Services | Sphorix France", description, url: "/services", type: "website" },
-};
+export const metadata = pageMetadata("Services | Sphorix France", description, "/services");
 
 const invoiceSteps = [
   { title: "Faire le point", text: "Vos factures actuelles, vos logiciels et ce qui manque." },

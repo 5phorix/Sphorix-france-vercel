@@ -4,10 +4,10 @@ export default function PolitiqueConfidentialitePage() {
   return (
     <main className="min-h-screen bg-slate-100 px-4 py-14 text-slate-900 sm:px-6 lg:px-8">
       <article className="mx-auto max-w-3xl rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-10">
-        <h1 className="text-3xl font-bold tracking-tight text-[#172b27] sm:text-4xl">
+        <h1 className="text-3xl font-bold tracking-tight text-[#101B4A] sm:text-4xl">
           Politique de confidentialité
         </h1>
-        <p className="mt-3 text-sm text-slate-500">Dernière mise à jour : 2 novembre 2026</p>
+        <p className="mt-3 text-sm text-slate-500">Dernière mise à jour : 28 décembre 2026</p>
         <p className="mt-6 leading-relaxed text-slate-600">
           Cette politique explique comment Sphorix France traite les données personnelles
           lors de la navigation sur le site, de l&apos;envoi d&apos;une demande, de la création
@@ -18,9 +18,9 @@ export default function PolitiqueConfidentialitePage() {
           <section>
             <h2 className="text-xl font-semibold text-slate-900">Responsable du traitement</h2>
             <p className="mt-2">
-              Le responsable du traitement est Sphorix France. Pour toute question ou demande
-              concernant vos données :{" "}
-              <a className="font-semibold text-[#b94d2d] underline underline-offset-2" href="mailto:contact@sphorix.fr">
+              Le responsable du traitement est Sphorix France (6 rue Gérard Philippe, 18100 Vierzon, SIRET 939 223 335 00026, téléphone
+              +33 7 81 52 53 93). Pour toute question ou demande concernant vos données :{" "}
+              <a className="font-semibold text-[#1F2F96] underline underline-offset-2" href="mailto:contact@sphorix.fr">
                 contact@sphorix.fr
               </a>.
             </p>
@@ -31,8 +31,13 @@ export default function PolitiqueConfidentialitePage() {
             <p className="mt-2">Selon les services que vous utilisez, les données peuvent comprendre :</p>
             <ul className="mt-2 list-disc space-y-1 pl-5">
               <li>
-                Pour les demandes de contact ou d&apos;estimation : nom, adresse email, téléphone
-                si renseigné, entreprise, activité, besoins et contenu du message.
+                Pour le formulaire de contact : nom, activité ou commerce, adresse email,
+                téléphone, besoins sélectionnés et message. Pour une demande d&apos;estimation :
+                les informations saisies dans son formulaire.
+              </li>
+              <li>
+                Pour la facturation : nom du client ou du fournisseur, numéro, date et montant
+                de la facture, et le document lui-même avec les informations qu&apos;il contient.
               </li>
               <li>
                 Pour un compte : adresse email, nom, entreprise, téléphone et informations
@@ -93,6 +98,10 @@ export default function PolitiqueConfidentialitePage() {
                 contrat et obligations légales applicables.
               </li>
               <li>
+                Établir, suivre et archiver les factures : obligations comptables et fiscales
+                légales.
+              </li>
+              <li>
                 Prévenir les soumissions abusives et sécuriser le site : intérêt légitime de
                 Sphorix France à protéger ses services.
               </li>
@@ -146,6 +155,10 @@ export default function PolitiqueConfidentialitePage() {
                 les durées imposées par les obligations légales applicables.
               </li>
               <li>
+                Les factures et pièces comptables sont conservées 10 ans à compter de la clôture
+                de l&apos;exercice concerné.
+              </li>
+              <li>
                 Les copies d&apos;échanges présentes dans les boîtes de messagerie sont utilisées
                 pour traiter les demandes et sont supprimées lorsqu&apos;elles ne sont plus
                 nécessaires.
@@ -159,12 +172,15 @@ export default function PolitiqueConfidentialitePage() {
               Les données sont accessibles aux personnes autorisées de Sphorix France et, dans
               la mesure nécessaire, aux prestataires qui contribuent au fonctionnement du site :
               Vercel pour l&apos;hébergement, Supabase pour l&apos;authentification et le stockage
-              des données, Stripe pour le paiement et le fournisseur de messagerie configuré
-              pour l&apos;envoi des emails. Lorsque le chatbot est activé, Microsoft Azure
+              des données, Stripe pour le paiement et OVHcloud pour la messagerie et l&apos;envoi des emails. Lorsque le chatbot est activé, Microsoft Azure
               (Azure AI Foundry et Azure AI Search) traite les messages nécessaires à la
               génération des réponses et à la recherche dans les pages publiques du site.
               Les conversations et comptes rendus sont stockés dans Supabase et accessibles
               aux administrateurs autorisés.
+            </p>
+            <p className="mt-3">
+              Les factures archivées sont conservées dans un espace privé Supabase, accessible
+              aux seuls administrateurs autorisés.
             </p>
             <p className="mt-3">
               Les documents de l&apos;espace client sont stockés dans un espace privé Supabase.
@@ -230,7 +246,7 @@ export default function PolitiqueConfidentialitePage() {
             </p>
             <p className="mt-3">
               Adressez votre demande à{" "}
-              <a className="font-semibold text-[#b94d2d] underline underline-offset-2" href="mailto:contact@sphorix.fr">
+              <a className="font-semibold text-[#1F2F96] underline underline-offset-2" href="mailto:contact@sphorix.fr">
                 contact@sphorix.fr
               </a>. Une preuve d&apos;identité ne sera demandée qu&apos;en cas de doute raisonnable
               sur votre identité. Nous répondrons dans un délai d&apos;un mois, susceptible d&apos;être
@@ -239,7 +255,7 @@ export default function PolitiqueConfidentialitePage() {
             <p className="mt-3">
               Vous pouvez également introduire une réclamation auprès de la{" "}
               <Link
-                className="font-semibold text-[#b94d2d] underline underline-offset-2"
+                className="font-semibold text-[#1F2F96] underline underline-offset-2"
                 href="https://www.cnil.fr/fr/plaintes"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -255,7 +271,7 @@ export default function PolitiqueConfidentialitePage() {
               Des mesures techniques et organisationnelles adaptées sont mises en œuvre pour
               protéger les données. Pour toute question sur cette politique ou sur le traitement
               de vos données, écrivez à{" "}
-              <a className="font-semibold text-[#b94d2d] underline underline-offset-2" href="mailto:contact@sphorix.fr">
+              <a className="font-semibold text-[#1F2F96] underline underline-offset-2" href="mailto:contact@sphorix.fr">
                 contact@sphorix.fr
               </a>.
             </p>

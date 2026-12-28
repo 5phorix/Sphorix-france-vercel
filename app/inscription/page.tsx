@@ -39,6 +39,8 @@ export default function InscriptionPage() {
           password,
           options: {
             data: {
+              // Mot de passe déjà choisi : la confirmation par e-mail ne doit pas le redemander.
+              password_set: true,
               full_name: fullName,
               company_name: companyName,
               phone,
@@ -83,12 +85,11 @@ export default function InscriptionPage() {
   return (
     <main className="min-h-screen bg-[#f4f0e9] px-4 py-28 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-lg rounded-[2rem] bg-white p-7 shadow-[0_20px_60px_rgba(15,23,42,0.08)] sm:p-10">
-        <p className="text-xs font-bold uppercase tracking-[0.2em] text-orange-600">Nouveau client</p>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
+        <h1 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
           Créer un compte
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-slate-600">
-          Rejoignez Sphorix France pour retrouver tous vos achats, factures et fichiers téléchargeables.
+          Rejoignez Sphorix France pour suivre votre dossier et retrouver vos documents.
         </p>
 
         {/* Toggle mode */}
@@ -210,7 +211,7 @@ export default function InscriptionPage() {
           </div>
 
           <p className="text-sm leading-relaxed text-slate-600">
-            Les informations de votre compte sont utilisées pour gérer votre accès et vos achats.
+            Les informations de votre compte sont utilisées pour gérer votre accès à votre espace client.
             Consultez notre{" "}
             <Link href="/politique-confidentialite" target="_blank" rel="noopener noreferrer" className="font-semibold text-orange-700 underline underline-offset-2">
               politique de confidentialité
